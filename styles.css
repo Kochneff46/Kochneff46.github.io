@@ -652,3 +652,13 @@ p { margin-top: 0; }
   .contact-action, .btn, .social-btn { width: 100%; }
   .site-footer { padding: 24px 18px; }
 }
+
+.agp-reading .site-header { display: flex; justify-content: space-between; align-items: center; }
+.agp-reading main { width: min(100% - 36px, 720px); margin: 42px auto 80px; }
+.agp-reading nav { color: var(--muted); font-size: .95rem; }
+.agp-reading h1 { font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.09; margin: .75em 0; }
+.agp-reading h2 { font-size: clamp(1.3rem, 3vw, 1.75rem); line-height: 1.2; margin: 1.4em 0 .5em; }
+.agp-reading article { border-top: 1px solid var(--line-strong); }
+.agp-reading p { color: var(--gray); font-size: 1.125rem; line-height: 1.65; }
+.agp-reading h2 a { color: var(--orange-2); text-underline-offset: .15em; }
+.agp-reading .btn { margin-top: 1.3rem; }
