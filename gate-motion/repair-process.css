@@ -1,0 +1,30 @@
+.agp-repair-process .agp-repair-steps {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: agp-repair-step;
+}
+.agp-repair-process .agp-repair-steps > li {
+  position: relative;
+  min-width: 0;
+  padding: .85rem 0 .85rem 2.65rem;
+  counter-increment: agp-repair-step;
+  border-top: 1px solid rgba(255,176,92,.2);
+}
+.agp-repair-process .agp-repair-steps > li::before {
+  content: counter(agp-repair-step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: .85rem;
+  color: #ffb05c;
+  font-size: .88rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.agp-repair-process h3 { margin: 0 0 .25rem; font-size: 1.05rem; line-height: 1.35; }
+.agp-repair-process p { margin: 0; color: #e2e8f0; overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .agp-repair-process .agp-repair-steps > li { padding-left: 1.95rem; }
+}

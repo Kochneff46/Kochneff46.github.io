@@ -1,0 +1,13 @@
+/* Reserve the quick-call button's footprint without resizing the gate scene. */
+@media (max-width:767px) {
+  body.agp-gate-page.agp-sectional-call-gutter {
+    --agp-call-gutter: calc(72px + env(safe-area-inset-right, 0px));
+  }
+  body.agp-gate-page.agp-sectional-call-gutter main,
+  body.agp-gate-page.agp-sectional-call-gutter footer {
+    padding-right: var(--agp-call-gutter);
+  }
+  body.agp-gate-page.agp-sectional-call-gutter .agp-contact-actions {
+    min-width: 0;
+  }
+}

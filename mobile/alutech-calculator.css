@@ -1,0 +1,33 @@
+.agp-gate-calculator-link {
+  display:inline-block; max-width:100%; box-sizing:border-box; padding:.75rem 1rem;
+  color:#182032; background:#ffb55c; border:1px solid transparent; border-radius:.65rem;
+  font:inherit; font-weight:700; cursor:pointer; text-align:center;
+}
+.agp-gate-calculator-link[hidden] {display:none;}
+.agp-gate-quote {
+  box-sizing:border-box; width:min(34rem,calc(100% - 1.5rem)); max-width:none;
+  max-height:calc(100% - 1.5rem); max-height:calc(100dvh - 1.5rem); overflow:auto;
+  color:#f4f6fb; background:#171d29; border:1px solid #57647b;
+  border-radius:1rem; padding:clamp(.875rem,4vw,1.5rem);
+}
+.agp-gate-quote::backdrop {background:rgb(8 11 17 / .75);}
+.agp-gate-quote h2 {margin:0; color:inherit; font-size:clamp(1.2rem,4vw,1.55rem);}
+.agp-gate-quote-head {display:flex; align-items:start; gap:.7rem; justify-content:space-between;}
+.agp-gate-quote-close {
+  flex:0 0 2.75rem; min-height:2.75rem; color:inherit; background:#2b3547;
+  border:1px solid #65728a; border-radius:.5rem; font-size:1.55rem; cursor:pointer;
+}
+.agp-gate-quote-form,.agp-gate-quote-form label {display:grid; gap:.5rem;}
+.agp-gate-quote-form {gap:.9rem;}
+.agp-gate-quote-fields {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem;}
+.agp-gate-quote input,.agp-gate-quote select {
+  box-sizing:border-box; min-width:0; width:100%; min-height:2.75rem; padding:.45rem .55rem;
+  border:1px solid #73839c; border-radius:.45rem; color:#fafbff; background:#222b3b; font:inherit;
+}
+.agp-gate-quote-result:not(:empty) {padding:.75rem; background:#28364c; border-radius:.5rem; font-weight:650;}
+.agp-gate-quote-result:empty {margin:0;}
+.agp-gate-quote-note {color:#d5dce9; font-size:.9rem;}
+.agp-gate-quote-contact {color:#ffd49f; text-decoration:underline;}
+.agp-gate-quote :is(button,input,select,a):focus-visible,.agp-gate-calculator-link:focus-visible {
+  outline:3px solid #a8c9ff; outline-offset:2px;
+}

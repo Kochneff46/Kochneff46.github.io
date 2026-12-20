@@ -1,0 +1,17 @@
+.agp-quick-call { display:none; }
+@media (max-width:767px) {
+  body.agp-has-quick-call { padding-bottom:calc(78px + env(safe-area-inset-bottom,0px)); }
+  .agp-quick-call {
+    display:inline-flex; position:fixed; z-index:1000;
+    right:calc(14px + env(safe-area-inset-right,0px));
+    bottom:calc(12px + env(safe-area-inset-bottom,0px));
+    box-sizing:border-box; width:48px; height:48px; align-items:center; justify-content:center;
+    padding:0; border:1px solid #ffc381; border-radius:50%;
+    background:#ff8a1f; color:#05070d;
+    font:750 .91rem/1.1 system-ui,sans-serif; text-decoration:none;
+    box-shadow:0 3px 14px #05070d9e;
+  }
+  .agp-quick-call:focus-visible { outline:2px solid #f8fafc; outline-offset:3px; }
+  .agp-quick-call[hidden] { display:none; }
+  .agp-quick-call svg { width:20px; height:20px; flex:none; }
+}

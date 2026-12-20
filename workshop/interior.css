@@ -1,0 +1,51 @@
+/* The shared AutoGatesPro workshop photo; no animated or mechanical layers. */
+body.agp-workshop-interior { isolation: isolate; background: #080b12; }
+body.agp-workshop-interior::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(5,7,13,.91), rgba(5,7,13,.82) 52%, rgba(5,7,13,.64)),
+    linear-gradient(180deg, rgba(5,7,13,.12), rgba(5,7,13,.65)),
+    url("atelier-stock.webp") 70% center / cover no-repeat;
+}
+@media (max-width: 720px) {
+  body.agp-workshop-interior::before {
+    background:
+      linear-gradient(180deg, rgba(5,7,13,.76), rgba(5,7,13,.92)),
+      url("atelier-stock.webp") 68% center / cover no-repeat;
+  }
+}
+.agp-workshop-interior.agp-reading {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --agp-orange: #ff8a1f;
+  --agp-on-black: #05070d;
+}
+.agp-reading .agp-reading-header {
+  position: sticky; top: 0; z-index: 4; flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  background: rgba(5,7,13,.95);
+  border-bottom: 1px solid #2b303b;
+  backdrop-filter: blur(8px);
+}
+.agp-reading .agp-reading-brand { text-decoration: none; }
+.agp-reading .agp-reading-brand strong { color: var(--agp-orange); font-weight: 850; }
+.agp-reading .agp-reading-brand small { color: #cbd5e1; }
+.agp-reading .agp-reading-nav {
+  display: flex; flex-wrap: wrap; gap: .2rem .95rem; align-items: center;
+}
+.agp-reading .agp-reading-nav a { color: #f8fafc; font-weight: 650; text-decoration: none; padding: .3em 0; }
+.agp-reading h2 a, .agp-reading .agp-reading-crumb a,
+.agp-reading .agp-reading-nav a[aria-current="page"] { color: var(--agp-orange); }
+.agp-reading h2 a:hover, .agp-reading .agp-reading-crumb a:hover,
+.agp-reading .agp-reading-nav a:hover { color: #ffb05c; text-decoration: underline; }
+.agp-reading a:focus-visible { outline: 2px solid var(--agp-orange); outline-offset: 4px; border-radius: 2px; }
+.agp-reading .btn { background: var(--agp-orange); color: var(--agp-on-black); border-color: var(--agp-orange); }
+.agp-reading main { max-width: 720px; }
+@media (max-width: 600px) {
+  .agp-reading .agp-reading-header { gap: .45rem .8rem; }
+  .agp-reading .agp-reading-nav { column-gap: .76rem; font-size: .9rem; }
+  .agp-reading main { margin-top: 26px; }
+}

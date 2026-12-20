@@ -1,0 +1,43 @@
+/* Сцена неподвижна. Меняется только положение створок в фотокадре. */
+body.agp-gate-page { isolation:isolate; background:#080b12 }
+body.agp-gate-page::before { display:none }
+.agp-gate-scene { position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden; background:#080b12 }
+.agp-gate-frame { position:absolute; inset:0 0 0 auto; width:clamp(620px,78vw,1440px); height:100%; overflow:hidden }
+.agp-gate-frame>img,.agp-gate-frame>canvas { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:55% center }
+.agp-gate-frame>canvas:not(.agp-ready) { visibility:hidden }
+.agp-gate-scene::after { content:""; position:absolute; inset:0; background:
+ linear-gradient(90deg,#080b12 0%,rgba(8,11,18,.96) 24%,rgba(8,11,18,.88) 39%,rgba(8,11,18,.32) 64%,rgba(8,11,18,.12) 100%),
+ linear-gradient(180deg,rgba(8,11,18,.62),transparent 25%,transparent 68%,rgba(8,11,18,.72));
+}
+body.agp-gate-page>header { position:relative; background:rgba(8,11,18,.95) }
+body.agp-gate-page main>.hero { background:rgba(13,20,29,.91); border-color:#4b3b31 }
+body.agp-gate-page .card { background:rgba(13,20,29,.93); border-color:#4b3b31 }
+body.agp-gate-page main>.section { background:rgba(8,11,18,.72); padding:15px clamp(14px,2.4vw,25px) 18px; border-radius:14px }
+body.agp-gate-page footer { background:rgba(8,11,18,.8); border-radius:12px 12px 0 0 }
+@media (min-width:1060px) {
+ body.agp-gate-page main { --offset:max(25px,calc((100vw - 1200px)/2)); margin-left:var(--offset); margin-right:auto; width:min(620px,51vw); padding-left:0 }
+ body.agp-gate-page main .grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+ body.agp-gate-page .agp-service-photo img { max-height:310px; object-fit:contain; object-position:center }
+ body.agp-gate-page footer { margin-left:max(25px,calc((100vw - 1200px)/2)); width:min(620px,51vw) }
+ body.agp-gate-page[data-gate-purpose="install"] .agp-motion-illustration { display:none }
+}
+@media (max-width:1059px) {
+ .agp-gate-frame { width:100%; top:52px }
+ .agp-gate-frame>img,.agp-gate-frame>canvas { object-position:58% center }
+ .agp-gate-scene::after { background:linear-gradient(180deg,rgba(8,11,18,.41),rgba(8,11,18,.54) 51%,rgba(8,11,18,.85)) }
+}
+@media (max-width:680px) {
+ .agp-gate-frame { height:min(64svh,510px); top:62px }
+ .agp-gate-frame>img,.agp-gate-frame>canvas { object-position:center 48% }
+ body.agp-gate-page main { padding-top:clamp(112px,27vw,178px) }
+ body.agp-gate-page main>.hero { background:rgba(13,20,29,.92) }
+ .agp-gate-scene::after { background:linear-gradient(180deg,rgba(8,11,18,.35),rgba(8,11,18,.42) 48%,#080b12 85%) }
+}
+@media (max-width:680px) {
+ .agp-gate-frame { width:100%; height:auto; aspect-ratio:3 / 2 }
+ .agp-gate-frame>img,.agp-gate-frame>canvas { object-fit:contain; object-position:center top }
+ .agp-gate-scene::after { background:linear-gradient(180deg,rgba(8,11,18,.25),rgba(8,11,18,.38) 30%,#080b12 59%) }
+}
+@media (min-width:1060px) {
+ .agp-gate-frame>img,.agp-gate-frame>canvas { object-fit:contain; object-position:right center }
+}
