@@ -1,0 +1,1910 @@
+{
+  "name": "Названия на карте AutoGatesPro",
+  "notice": "Проверяйте выезд по полному адресу. Точки внутри ориентировочного контура.",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "source": "https://www.openstreetmap.org/copyright",
+  "entries": [
+    {
+      "name": "Аббакумово",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451749181,
+          "lat": 56.0037216,
+          "lon": 37.5243858,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Аксаково",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195808,
+          "lat": 56.0407503,
+          "lon": 37.6075564,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Акулово",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 976861600,
+          "lat": 56.0073299,
+          "lon": 37.796473,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Алтуфьевский",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340440,
+          "lat": 55.880255,
+          "lon": 37.5816349,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Афанасово",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1938129847,
+          "lat": 55.9623969,
+          "lon": 37.593121,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Бабушкинский",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340441,
+          "lat": 55.8659576,
+          "lon": 37.6638944,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Беляниново",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452190136,
+          "lat": 55.9487473,
+          "lon": 37.6463625,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Бибирево",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340442,
+          "lat": 55.894728,
+          "lon": 37.6061515,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Болшево",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 750612248,
+          "lat": 55.9309046,
+          "lon": 37.8643441,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Бородино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452202255,
+          "lat": 55.9250108,
+          "lon": 37.660864,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Братовщина",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360001465,
+          "lat": 56.0516179,
+          "lon": 37.8760243,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Бурково",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 770766331,
+          "lat": 55.9330475,
+          "lon": 37.8903858,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Валентиновка",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 798676721,
+          "lat": 55.9209998,
+          "lon": 37.8935384,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Васильевское",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 762411301,
+          "lat": 55.9377158,
+          "lon": 37.9199149,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Верхние Лихоборы",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 2331514692,
+          "lat": 55.8518011,
+          "lon": 37.5662057,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Виноградово",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452167867,
+          "lat": 55.9459803,
+          "lon": 37.5385192,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Виноградовские Горки",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4450547390,
+          "lat": 55.9480381,
+          "lon": 37.5248712,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Витенёво",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195811,
+          "lat": 56.046124,
+          "lon": 37.677258,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Восточное Дегунино",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 2330523633,
+          "lat": 55.8829192,
+          "lon": 37.5577688,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Высоково",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360001700,
+          "lat": 55.9605991,
+          "lon": 37.7468551,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Гознак",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 798676716,
+          "lat": 55.9547784,
+          "lon": 37.9370605,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Горки",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4600187886,
+          "lat": 55.9477151,
+          "lon": 37.5324063,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Грибово",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3602785651,
+          "lat": 56.0089704,
+          "lon": 37.968534,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Данилково",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195805,
+          "lat": 56.0578575,
+          "lon": 37.5832838,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Дарьино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3489138654,
+          "lat": 56.0971861,
+          "lon": 37.8381088,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Дзержинец",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 11652332307,
+          "lat": 56.0110055,
+          "lon": 37.8639986,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Доровское",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480381593,
+          "lat": 56.0434966,
+          "lon": 37.990463,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "ДСК «Зеленый городок»",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1684501649,
+          "lat": 56.0007839,
+          "lon": 37.8422872,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Ерёмино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451744211,
+          "lat": 56.0079873,
+          "lon": 37.5444252,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Жилой комплекс \"Московские Водники\"",
+      "place": "quarter",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 5173823559,
+          "lat": 55.9621976,
+          "lon": 37.5249517,
+          "place": "quarter"
+        }
+      ]
+    },
+    {
+      "name": "Жилой комплекс \"Ярославский\"",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4853573199,
+          "lat": 55.9129178,
+          "lon": 37.7107188,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Жуковка",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 6728775069,
+          "lat": 56.0506613,
+          "lon": 37.9926743,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Заветы Ильича",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 979286828,
+          "lat": 56.0445334,
+          "lon": 37.854505,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Заповедный уголок",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 6064272838,
+          "lat": 55.8679401,
+          "lon": 37.6379532,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Звягино",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360001369,
+          "lat": 55.9845147,
+          "lon": 37.7999246,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Здравница",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360002103,
+          "lat": 55.9589391,
+          "lon": 37.730289,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Зеленоградский",
+      "place": "town",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360000591,
+          "lat": 56.10145,
+          "lon": 37.916,
+          "place": "town"
+        }
+      ]
+    },
+    {
+      "name": "Зелёный",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480382931,
+          "lat": 56.0394336,
+          "lon": 37.9686315,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Зелёный Городок",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1481350135,
+          "lat": 56.0396815,
+          "lon": 37.9147163,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Зимино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1520000939,
+          "lat": 55.9643886,
+          "lon": 37.7179909,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Зимогорье",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480395989,
+          "lat": 56.0978537,
+          "lon": 37.8830246,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Кавезино",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3062633064,
+          "lat": 55.9865997,
+          "lon": 37.8809804,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Капустино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4600191641,
+          "lat": 55.9838057,
+          "lon": 37.5296703,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Кардо-Лента",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1938129854,
+          "lat": 55.9684201,
+          "lon": 37.7574606,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Клязьма",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360000931,
+          "lat": 55.9815586,
+          "lon": 37.8338072,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Комаровка",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1416878438,
+          "lat": 55.9560601,
+          "lon": 37.8593554,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Комитетский Лес",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 798623929,
+          "lat": 55.9289731,
+          "lon": 37.8318808,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Комягино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452255993,
+          "lat": 55.9951569,
+          "lon": 37.9576326,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Коптелино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480393894,
+          "lat": 56.0348955,
+          "lon": 37.9540679,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Коргашино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452178612,
+          "lat": 55.9736453,
+          "lon": 37.7459819,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Костино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195951,
+          "lat": 56.0418425,
+          "lon": 37.9056299,
+          "place": "village"
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 770678904,
+          "lat": 55.913884,
+          "lon": 37.8560111,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Коттеджный поселок \"Лазурный берег\"",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 2998366561,
+          "lat": 56.0678008,
+          "lon": 37.6694349,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Кощейково",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1449504783,
+          "lat": 56.0818363,
+          "lon": 37.9171657,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "КП \"Зеленый Мыс\"",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1269758240,
+          "lat": 56.0859411,
+          "lon": 37.6376888,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Красная Горка",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4599848122,
+          "lat": 55.9906006,
+          "lon": 37.5268372,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Крюково",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195883,
+          "lat": 56.048809,
+          "lon": 37.598016,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Кудринка",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4141977805,
+          "lat": 55.9893653,
+          "lon": 37.849145,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Леонидовка",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1637761014,
+          "lat": 55.9220726,
+          "lon": 37.7823683,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Лесные Горки",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1482217631,
+          "lat": 55.9520978,
+          "lon": 37.8857893,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Лесные Поляны",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480352108,
+          "lat": 55.959134,
+          "lon": 37.8648738,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Лианозово",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340661,
+          "lat": 55.902142,
+          "lon": 37.569054,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Лосиноостровский",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340663,
+          "lat": 55.882607,
+          "lon": 37.694542,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Любимовка",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 2082215070,
+          "lat": 55.9555478,
+          "lon": 37.8466508,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Малое Ивановское",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3427611251,
+          "lat": 56.0792191,
+          "lon": 37.5921496,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Манюхино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195877,
+          "lat": 56.0149324,
+          "lon": 37.7210006,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Марьина Гора",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451901574,
+          "lat": 56.0881939,
+          "lon": 37.7514225,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Матюшино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451855415,
+          "lat": 56.1015651,
+          "lon": 37.8542347,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "микрорайон Инессы Арманд",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1652604870,
+          "lat": 55.9950277,
+          "lon": 37.8667724,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "микрорайон Моспроекта",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 2103190676,
+          "lat": 56.0205189,
+          "lon": 37.8560492,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "микрорайон Новое Ельдигино",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1745833499,
+          "lat": 56.118394,
+          "lon": 37.8253529,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "микрорайон Посёлок Пироговский",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452174563,
+          "lat": 55.9808697,
+          "lon": 37.7442688,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "микрорайон Шараповка",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3905602159,
+          "lat": 55.9131694,
+          "lon": 37.7538451,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Михалёво",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195909,
+          "lat": 56.086253,
+          "lon": 37.69866,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Мытищи-16",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1719343382,
+          "lat": 55.9446207,
+          "lon": 37.661073,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Нагорное",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4917216911,
+          "lat": 55.9037184,
+          "lon": 37.6289458,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Невзорово",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452163475,
+          "lat": 56.0039079,
+          "lon": 37.9357278,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Николо-Прозорово",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4599959984,
+          "lat": 56.0829476,
+          "lon": 37.624121,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Никульское",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195884,
+          "lat": 56.022443,
+          "lon": 37.683712,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Новая Деревня",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1652604861,
+          "lat": 56.0186997,
+          "lon": 37.865092,
+          "place": "suburb"
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 4599848870,
+          "lat": 56.0014678,
+          "lon": 37.6548661,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Новоалександрово",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195810,
+          "lat": 55.9811226,
+          "lon": 37.5575614,
+          "place": "hamlet"
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 699261205,
+          "lat": 55.9773642,
+          "lon": 37.5747779,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Новогрязново",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4415531451,
+          "lat": 55.9599193,
+          "lon": 37.5399255,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Новое Пушкино",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 11652332305,
+          "lat": 56.0261076,
+          "lon": 37.858128,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Новое Федоскино",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 2515646205,
+          "lat": 56.0551019,
+          "lon": 37.5880806,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Новосельцево",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451742559,
+          "lat": 56.003265,
+          "lon": 37.5860912,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Новые Горки",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 770766328,
+          "lat": 55.9425316,
+          "lon": 37.9045964,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Новые Подлипки",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 798623928,
+          "lat": 55.9212906,
+          "lon": 37.843068,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "О'Пушкино",
+      "place": "neighbourhood",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4141977810,
+          "lat": 56.0213352,
+          "lon": 37.8606355,
+          "place": "neighbourhood"
+        }
+      ]
+    },
+    {
+      "name": "Осташково",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451738277,
+          "lat": 55.99489,
+          "lon": 37.6253747,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Отрадное",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340679,
+          "lat": 55.8646371,
+          "lon": 37.6044745,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Паршино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480393069,
+          "lat": 56.021268,
+          "lon": 37.9352451,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Первомайский",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 770766336,
+          "lat": 55.944391,
+          "lon": 37.8670778,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Пестово",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3987071272,
+          "lat": 56.0636167,
+          "lon": 37.6856689,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Петушки",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480309440,
+          "lat": 56.0919946,
+          "lon": 37.8440365,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Пирогово",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452174557,
+          "lat": 55.9781862,
+          "lon": 37.7282709,
+          "place": "village"
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 4599919947,
+          "lat": 55.9822098,
+          "lon": 37.7396035,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Поведники",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452230586,
+          "lat": 55.9769343,
+          "lon": 37.6084193,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Погорелки",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452187064,
+          "lat": 55.9619997,
+          "lon": 37.6514525,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Подлипки",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 798618659,
+          "lat": 55.9212579,
+          "lon": 37.8150725,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Подольниха",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195799,
+          "lat": 56.0803315,
+          "lon": 37.6484705,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Подрезово",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1229124128,
+          "lat": 55.9718622,
+          "lon": 37.7004743,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Покровская Гора",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1393852192,
+          "lat": 55.9801949,
+          "lon": 37.5445057,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Посёлок леспаркхоза Клязьминский",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4415525659,
+          "lat": 55.9651731,
+          "lon": 37.5763817,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "посёлок Мебельной Фабрики",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4599919946,
+          "lat": 55.970631,
+          "lon": 37.722973,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Посёлок Пироговского лесопарка",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4249960120,
+          "lat": 55.9453214,
+          "lon": 37.7497386,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "посёлок Птицефабрики",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452164843,
+          "lat": 55.9989443,
+          "lon": 37.5431949,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "посёлок санатория «Тишково»",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480317274,
+          "lat": 56.0800819,
+          "lon": 37.742803,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "посёлок совхоза «Марфино»",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4600208057,
+          "lat": 56.0818304,
+          "lon": 37.5607377,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Пруссы",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195886,
+          "lat": 56.02274,
+          "lon": 37.706351,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Раково",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3297123430,
+          "lat": 56.1066385,
+          "lon": 37.7658644,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Рупасово",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4864104434,
+          "lat": 55.9249313,
+          "lon": 37.7487017,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Свиблово",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340685,
+          "lat": 55.8525814,
+          "lon": 37.6447002,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Свиноедово",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1592353074,
+          "lat": 55.9652091,
+          "lon": 37.7377096,
+          "place": "hamlet"
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 4599985592,
+          "lat": 55.962639,
+          "lon": 37.728279,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Сгонники",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452200317,
+          "lat": 55.9193266,
+          "lon": 37.6766937,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Северное Медведково",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340687,
+          "lat": 55.889663,
+          "lon": 37.6529265,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Северный",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340688,
+          "lat": 55.9278692,
+          "lon": 37.5466963,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Семенищево",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195804,
+          "lat": 56.0529354,
+          "lon": 37.5930427,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Семёновское",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195924,
+          "lat": 56.1048305,
+          "lon": 37.7880002,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Семкино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451742562,
+          "lat": 55.9981655,
+          "lon": 37.5658919,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Серебрянка",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 11652332306,
+          "lat": 56.0066467,
+          "lon": 37.8696759,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Сорокино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195868,
+          "lat": 55.987534,
+          "lon": 37.667914,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Старые Горки",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 770766329,
+          "lat": 55.9407813,
+          "lon": 37.882172,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Степаньково",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195937,
+          "lat": 56.0619408,
+          "lon": 37.8049764,
+          "place": "village"
+        },
+        {
+          "osm_type": "node",
+          "osm_id": 4600193790,
+          "lat": 56.0280982,
+          "lon": 37.6352924,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Строитель",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 2082215080,
+          "lat": 55.9321454,
+          "lon": 37.7953353,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Тайнинское",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1662142510,
+          "lat": 55.8989737,
+          "lon": 37.6944142,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Тарасовка",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360001399,
+          "lat": 55.9606738,
+          "lon": 37.8243132,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Текстильщик",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 798623927,
+          "lat": 55.9486008,
+          "lon": 37.8330295,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Терпигорьево",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452187066,
+          "lat": 55.97452,
+          "lon": 37.6571734,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Тишково",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195921,
+          "lat": 56.090464,
+          "lon": 37.738133,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Троицкое",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1126489747,
+          "lat": 55.9827425,
+          "lon": 37.5759351,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Ульянково",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195880,
+          "lat": 56.0016135,
+          "lon": 37.7119065,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Федоскино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195801,
+          "lat": 56.0514181,
+          "lon": 37.5776154,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Фелисово",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195798,
+          "lat": 56.066272,
+          "lon": 37.623,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Финский",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4006753788,
+          "lat": 55.9088215,
+          "lon": 37.8223246,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Ховрино",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1452192921,
+          "lat": 55.9346236,
+          "lon": 37.6514148,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Челобитьево",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1451626077,
+          "lat": 55.9065768,
+          "lon": 37.6726416,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Челюскинский",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1480338405,
+          "lat": 55.9502518,
+          "lon": 37.808869,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Черкизово",
+      "place": "town",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 360001008,
+          "lat": 55.9693329,
+          "lon": 37.7804331,
+          "place": "town"
+        }
+      ]
+    },
+    {
+      "name": "Чиверёво",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 1938129851,
+          "lat": 55.9931975,
+          "lon": 37.6093179,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Шолохово",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195791,
+          "lat": 56.0489571,
+          "lon": 37.5350606,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Юбилейный",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 355019008,
+          "lat": 55.9368065,
+          "lon": 37.8435779,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Юдино",
+      "place": "village",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195876,
+          "lat": 56.0021001,
+          "lon": 37.7276508,
+          "place": "village"
+        }
+      ]
+    },
+    {
+      "name": "Южное Медведково",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 3783340702,
+          "lat": 55.8748262,
+          "lon": 37.6338939,
+          "place": "suburb"
+        }
+      ]
+    },
+    {
+      "name": "Юрьево",
+      "place": "hamlet",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 256195807,
+          "lat": 56.0537831,
+          "lon": 37.6438779,
+          "place": "hamlet"
+        }
+      ]
+    },
+    {
+      "name": "Ядреево",
+      "place": "suburb",
+      "points": [
+        {
+          "osm_type": "node",
+          "osm_id": 4037581766,
+          "lat": 55.9219081,
+          "lon": 37.7246059,
+          "place": "suburb"
+        }
+      ]
+    }
+  ]
+}

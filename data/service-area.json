@@ -1,0 +1,189 @@
+{
+  "name": "AutoGatesPro — зона выезда",
+  "zone": "Ориентировочная граница с существующей карты. Пограничные адреса уточняются.",
+  "map": "https://kochneff46.github.io/#zona-vyezda",
+  "list": "https://kochneff46.github.io/cities/#settlements",
+  "settlements": [
+    {
+      "id": "moscow",
+      "name": "Север Москвы",
+      "coverage": "основная зона",
+      "note": "Между Дмитровским и Ярославским шоссе, до Северо-Восточной хорды.",
+      "page": "/moscow.html",
+      "aliases": [
+        "Москва",
+        "СВАО"
+      ]
+    },
+    {
+      "id": "mytishchi",
+      "name": "Мытищи",
+      "coverage": "основная зона",
+      "note": "",
+      "page": "/mytishchi.html",
+      "aliases": []
+    },
+    {
+      "id": "korolev",
+      "name": "Королёв",
+      "coverage": "основная зона",
+      "note": "",
+      "page": "/korolev.html",
+      "aliases": [
+        "Королев"
+      ]
+    },
+    {
+      "id": "pushkino",
+      "name": "Пушкино",
+      "coverage": "основная зона",
+      "note": "",
+      "page": "/pushkino.html",
+      "aliases": []
+    },
+    {
+      "id": "ivanteevka",
+      "name": "Ивантеевка",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "mamontovka",
+      "name": "Мамонтовка",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "pravdinsky",
+      "name": "Правдинский",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "lesnoy",
+      "name": "Лесной",
+      "coverage": "по карте",
+      "note": "Посёлок в районе Пушкино.",
+      "page": "",
+      "aliases": [
+        "посёлок Лесной"
+      ]
+    },
+    {
+      "id": "eldigino",
+      "name": "Ельдигино",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "levkovo",
+      "name": "Левково",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "zverosovkhoza",
+      "name": "Посёлок Зверосовхоза",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": [
+        "Зверосовхоз"
+      ]
+    },
+    {
+      "id": "zhostovo",
+      "name": "Жостово",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "marfino",
+      "name": "Марфино",
+      "coverage": "по карте",
+      "note": "Деревня в городском округе Мытищи.",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "veshki",
+      "name": "Вёшки",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": [
+        "Вешки"
+      ]
+    },
+    {
+      "id": "gribki",
+      "name": "Грибки",
+      "coverage": "по карте",
+      "note": "",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "boltino",
+      "name": "Болтино",
+      "coverage": "уточняем по адресу",
+      "note": "Указано на странице Мытищ; уточняем по адресу.",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "dolgoprudny",
+      "name": "Долгопрудный",
+      "coverage": "частично",
+      "note": "Только со стороны Дмитровского шоссе. Выезд уточняем по адресу.",
+      "page": "",
+      "aliases": []
+    },
+    {
+      "id": "khimki",
+      "name": "Химки",
+      "coverage": "уточняем по адресу",
+      "note": "Не входит целиком в основную зону.",
+      "page": "/khimki.html",
+      "aliases": []
+    },
+    {
+      "id": "balashiha",
+      "name": "Балашиха",
+      "coverage": "уточняем по адресу",
+      "note": "Не входит целиком в основную зону.",
+      "page": "/balashiha.html",
+      "aliases": []
+    },
+    {
+      "id": "schelkovo",
+      "name": "Щёлково",
+      "coverage": "уточняем по адресу",
+      "note": "Не входит целиком в основную зону.",
+      "page": "/schelkovo.html",
+      "aliases": [
+        "Щелково"
+      ]
+    },
+    {
+      "id": "dmitrov",
+      "name": "Дмитров",
+      "coverage": "уточняем по адресу",
+      "note": "Не входит целиком в основную зону.",
+      "page": "/dmitrov.html",
+      "aliases": []
+    }
+  ]
+}
